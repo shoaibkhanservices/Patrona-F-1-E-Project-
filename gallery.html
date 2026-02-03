@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery - PATRONA Puppy</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="navbar-brand"><a href="/index.html">PATRONA</a></div>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html" class="active">Home</a></li>
+            <li><a href="encyclopedia.html">Breeds</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="nutrition.html">Nutrition</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="hamburger">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+    </nav>
+
+    <!-- Gallery Hero -->
+    <header class="gallery-hero">
+        <h1>Ms Patrona's Gallery</h1>
+    </header>
+
+
+    <section class="container section">
+
+        <h2 class="section-title text-brown">Moments of Joy</h2>
+        <p style="text-align:center; margin-bottom:40px; color:#666; font-size:1.1rem;">Capturing the purest moments of
+            our furry companions from around the world.</p>
+
+        <div class="gallery-grid" id="gallery-grid">
+            <!-- JS Injected -->
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-layout">
+            <!-- Left: Query Form -->
+            <div>
+                <h3 style="margin-bottom:20px;">Submit a Query</h3>
+                <form class="footer-form" onsubmit="event.preventDefault(); alert('Message sent!');">
+                    <input type="text" placeholder="Your Name">
+                    <input type="email" placeholder="Your Email">
+                    <textarea rows="3" placeholder="Ask Ms. Patrona..."></textarea>
+                    <button type="submit" class="btn-custom">Send Message</button>
+                </form>
+            </div>
+
+            <!-- Right: Info -->
+            <div style="text-align:center; display:flex; flex-direction:column; justify-content:center;">
+                <h2>PATRONA</h2>
+                <div class="social-icons">
+                    <i class="fab fa-facebook"></i>
+                    <i class="fab fa-instagram"></i>
+                    <i class="fab fa-twitter"></i>
+                </div>
+                <p>&copy; 2026 Ms.Patrona. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="./data.js"></script>
+    <script src="./script.js"></script>
+   
+</body>
+
+</html>

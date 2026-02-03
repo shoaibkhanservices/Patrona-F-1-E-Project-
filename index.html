@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PATRONA | World of Paws</title>
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="navbar-brand"><a href="/index.html">PATRONA</a></div>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html" class="active">Home</a></li>
+            <li><a href="encyclopedia.html">Breeds</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="nutrition.html">Nutrition</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="hamburger">
+           <i class="fa-solid fa-bars"></i>
+        </div>
+    </nav>
+
+    <!-- Section B: Hero Section -->
+    <header class="hero-section">
+        <div class="hero-content">
+            <h1>Discover the World of Paws</h1>
+            <p>"Patrona: Serving Veterans, Loving Pets."</p>
+            <button class="btn-custom"
+                onclick="document.getElementById('breeds').scrollIntoView({behavior: 'smooth'})">Find Your
+                Breed</button>
+        </div>
+    </header>
+
+    <!-- Section C: The Filter & Grid -->
+    <section id="breeds" class="section">
+        <div class="container">
+            <h2 class="section-title text-brown">Find Your Favourite Breeds</h2>
+
+            <!-- Filters -->
+            <div class="filter-bar" id="filter-buttons">
+                <button class="btn-outline-brown active" onclick="filterDogs('All')">All</button>
+                <button class="btn-outline-brown" onclick="filterDogs('Herding')">Herding</button>
+                <button class="btn-outline-brown" onclick="filterDogs('Sporting')">Sporting</button>
+                <button class="btn-outline-brown" onclick="filterDogs('Toy')">Toy</button>
+                <button class="btn-outline-brown" onclick="filterDogs('Working')">Working</button>
+            </div>
+
+            <!-- Grid -->
+            <div class="card-grid" id="dog-grid">
+                <!-- JS will inject cards here -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Section D: Nutrition & Care -->
+    <section class="section section-beige">
+        <div class="container">
+            <div class="split-layout">
+                <div>
+                    <h2 class="text-brown mb-4">Healthy Dog Food</h2>
+                    <ul class="list-check">
+                        <li><i class="fas fa-check"></i> High protein for active breeds.</li>
+                        <li><i class="fas fa-check"></i> Avoid grapes, chocolate, and onions.</li>
+                        <li><i class="fas fa-check"></i> Fresh water availability 24/7.</li>
+                        <li><i class="fas fa-check"></i> Vet-approved supplements for seniors.</li>
+                    </ul>
+                </div>
+                <div>
+                    <img src="https://plus.unsplash.com/premium_photo-1683141107194-61e40e327e2b?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NXx8ZG9nJTIwaGVhbHRoeSUyMGZvb2R8ZW58MHx8MHx8fDA%3D"
+                        alt="Healthy Food" style="border-radius:12px; box-shadow:0 10px 20px rgba(0,0,0,0.1);">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section E: Footer & Query -->
+    <footer>
+        <div class="container footer-layout">
+            <!-- Left: Query Form -->
+            <div>
+                <h3 style="margin-bottom:20px;">Submit a Query</h3>
+                <form class="footer-form" onsubmit="event.preventDefault(); alert('Message sent!');">
+                    <input type="text" placeholder="Your Name">
+                    <input type="email" placeholder="Your Email">
+                    <textarea rows="3" placeholder="Ask Ms. Patrona..."></textarea>
+                    <button type="submit" class="btn-custom">Send Message</button>
+                </form>
+            </div>
+
+            <!-- Right: Info -->
+            <div style="text-align:center; display:flex; flex-direction:column; justify-content:center;">
+                <h2>PATRONA</h2>
+                <div class="social-icons">
+                    <i class="fab fa-facebook"></i>
+                    <i class="fab fa-instagram"></i>
+                    <i class="fab fa-twitter"></i>
+                </div>
+                <p>&copy; 2026 Ms.Patrona. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal Overlay -->
+    <div class="modal-overlay" id="dogModal">
+        <div class="modal-card">
+            <button class="modal-close" onclick="closeModal()">&times;</button>
+            <div class="modal-body">
+                <img src="" alt="Dog" class="modal-img" id="modalImage">
+                <div class="modal-info">
+                    <h2 class="text-brown" id="modalTitle">Dog Name</h2>
+                    <p style="color:#666; margin-bottom:10px;"><strong>Type:</strong> <span id="modalType">Type</span> |
+                        <strong>Origin:</strong> <span id="modalOrigin">Origin</span></p>
+                    <hr style="border:0; border-top:1px solid #eee; margin:15px 0;">
+                    <p class="text-brown" style="font-weight:bold;">Description</p>
+                    <p id="modalDesc" style="line-height:1.7;">Description...</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="./data.js"></script>
+    <script src="./script.js"></script>
+</body>
+
+</html>
